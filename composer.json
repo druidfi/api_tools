@@ -4,7 +4,7 @@
   "description": "",
   "keywords": ["Drupal"],
   "license": "GPL-2.0+",
-  "minimum-stability": "dev",
+  "minimum-stability": "stable",
   "require": {
     "league/uri": "^7.3"
   }
